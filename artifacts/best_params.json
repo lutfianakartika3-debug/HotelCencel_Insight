@@ -1,0 +1,5 @@
+{
+  "KNN": {"clf__n_neighbors": 31, "clf__weights": "distance"},
+  "Decision Tree": {"clf__criterion": "entropy", "clf__max_depth": 12, "clf__min_samples_leaf": 5},
+  "Random Forest": {"clf__max_depth": 20, "clf__max_features": "sqrt", "clf__min_samples_leaf": 1, "clf__n_estimators": 200}
+}
