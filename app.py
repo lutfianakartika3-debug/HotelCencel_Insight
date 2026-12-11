@@ -24,10 +24,10 @@ import streamlit as st
 from sklearn.metrics import f1_score, precision_score, recall_score
 from sklearn.tree import export_text
 
-from src import pipeline as P
+import pipeline as P
 
 ROOT = Path(__file__).parent
-DATA_PATH = ROOT / "data" / "Hotel_Reservations.csv"
+DATA_PATH = ROOT / "Hotel_Reservations.csv"
 ART = ROOT / "artifacts"
 
 # ----------------------------------------------------------------------------- #
