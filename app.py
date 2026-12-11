@@ -27,7 +27,7 @@ from sklearn.tree import export_text
 import pipeline as P
 
 ROOT = Path(__file__).parent
-DATA_PATH = ROOT / "Hotel_Reservations.csv"
+DATA_PATH = ROOT / "Hotel Reservations.csv"
 ART = ROOT / "artifacts"
 
 # ----------------------------------------------------------------------------- #
