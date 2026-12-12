@@ -1,9 +1,12 @@
 [theme]
-primaryColor="#f7a62dff"
-backgroundColor="#f7f595ff"
-secondaryBackgroundColor="#f0F2F6"
-textColor="#000000"
-font="garet"
+base = "light"
+primaryColor = "#2A78D6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F8"
+textColor = "#1F2937"
+font = "sans serif"
 
-# mode = "light" atau "dark"
-base="light"
+[theme.sidebar]
+backgroundColor = "#14315C"
+secondaryBackgroundColor = "#1E4275"
+textColor = "#FFFFFF"
