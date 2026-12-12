@@ -1,6 +1,6 @@
-streamlit
-  pandas
-  numpy
-  scikit-learn
-  plotly
-  kagglehub
+streamlit>=1.46,<2
+pandas==3.0.5
+numpy>=2.3
+scikit-learn==1.9.1
+matplotlib>=3.9
+openpyxl>=3.1
